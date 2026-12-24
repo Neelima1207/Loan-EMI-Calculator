@@ -1,13 +1,20 @@
 # Loan EMI Calculator
 
-Open `index.html` in your browser. No installation is needed.
+A React calculator for monthly loan repayments, total interest and total payment.
 
-## Files
+## Open the calculator
 
-- `index.html` contains the page and input fields.
-- `style.css` controls the layout and appearance.
-- `calculator.js` validates the inputs and calculates the monthly payment and total interest.
+Double-click `index.html` to open the included built version. Keep `style.css`, `app.bundle.js` and `finance-background.svg` in the same folder.
 
-The calculator assumes a fixed annual interest rate and monthly repayments. It excludes fees and taxes.
+## Edit and build
 
-Select Calculate EMI to display the estimate. The interest field accepts half-point steps.
+Install Node.js, then run:
+
+```sh
+npm install
+npm run build
+```
+
+The editable React interface is in `src/main.jsx`. The calculation and validation functions are in `src/loan.js`. Rebuild after changing the source.
+
+The calculator assumes a fixed annual rate and monthly repayments. It excludes fees and taxes.

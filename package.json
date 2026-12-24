@@ -1,0 +1,16 @@
+{
+  "name": "loan-emi-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/main.jsx --bundle --minify --outfile=app.bundle.js",
+    "dev": "esbuild src/main.jsx --bundle --outfile=app.bundle.js --servedir=. --serve=127.0.0.1:5173"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
